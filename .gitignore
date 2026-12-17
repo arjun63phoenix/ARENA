@@ -1,0 +1,10 @@
+.env
+.venv/
+bin/
+data/
+.pio/
+config.h
+__pycache__/
+*.pyc
+*.zip
+results/latest/
