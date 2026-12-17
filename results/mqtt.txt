@@ -1,0 +1,23 @@
+{"id":"13c0caf2cf57db70af0dc227","kind":"start","message":"failover"}
+{"id":"13c0caf2cf57db70af0dc227","kind":"election","message":"leader 1 term 1"}
+{"id":"13c0caf2cf57db70af0dc227","kind":"fault","message":"{\"at_ms\":1201,\"action\":\"kill_leader\",\"node\":1,\"amount\":0}"}
+{"id":"13c0caf2cf57db70af0dc227","kind":"alert","message":"Recovery requested for node 1"}
+{"id":"13c0caf2cf57db70af0dc227","kind":"election","message":"leader 2 term 2"}
+{"id":"13c0caf2cf57db70af0dc227","kind":"fault","message":"{\"at_ms\":2800,\"action\":\"heal\",\"node\":0,\"amount\":0}"}
+{"id":"13c0caf2cf57db70af0dc227","kind":"fault","message":"{\"at_ms\":3500,\"action\":\"partition\",\"node\":2,\"amount\":0}"}
+{"id":"13c0caf2cf57db70af0dc227","kind":"election","message":"leader 1 term 3"}
+{"id":"13c0caf2cf57db70af0dc227","kind":"fault","message":"{\"at_ms\":4900,\"action\":\"heal\",\"node\":0,\"amount\":0}"}
+{"id":"13c0caf2cf57db70af0dc227","kind":"finish","message":"PASS"}
+{"id":"0c9be5d4097898a2dfcd5d90","kind":"start","message":"quorum"}
+{"id":"0c9be5d4097898a2dfcd5d90","kind":"election","message":"leader 1 term 3"}
+{"id":"0c9be5d4097898a2dfcd5d90","kind":"fault","message":"{\"at_ms\":1000,\"action\":\"delay\",\"node\":0,\"amount\":110}"}
+{"id":"0c9be5d4097898a2dfcd5d90","kind":"fault","message":"{\"at_ms\":1400,\"action\":\"delay\",\"node\":1,\"amount\":130}"}
+{"id":"0c9be5d4097898a2dfcd5d90","kind":"fault","message":"{\"at_ms\":2600,\"action\":\"pause\",\"node\":0,\"amount\":0}"}
+{"id":"0c9be5d4097898a2dfcd5d90","kind":"fault","message":"{\"at_ms\":3000,\"action\":\"pause\",\"node\":1,\"amount\":0}"}
+{"id":"0c9be5d4097898a2dfcd5d90","kind":"alert","message":"Load reduced: majority unavailable or high risk"}
+{"id":"0c9be5d4097898a2dfcd5d90","kind":"fault","message":"{\"at_ms\":4900,\"action\":\"heal\",\"node\":0,\"amount\":0}"}
+{"id":"0c9be5d4097898a2dfcd5d90","kind":"election","message":"leader 1 term 7"}
+{"id":"0c9be5d4097898a2dfcd5d90","kind":"alert","message":"Stable majority: normal load restored"}
+{"id":"0c9be5d4097898a2dfcd5d90","kind":"fault","message":"{\"at_ms\":6300,\"action\":\"drop\",\"node\":2,\"amount\":60}"}
+{"id":"0c9be5d4097898a2dfcd5d90","kind":"fault","message":"{\"at_ms\":7600,\"action\":\"heal\",\"node\":0,\"amount\":0}"}
+{"id":"0c9be5d4097898a2dfcd5d90","kind":"finish","message":"PASS"}

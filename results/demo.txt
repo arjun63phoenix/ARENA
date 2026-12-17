@@ -1,0 +1,10 @@
+2026/12/15 21:33:39 9890aab283f7e96d25512935 start demo
+2026/12/15 21:33:39 9890aab283f7e96d25512935 election leader 0 term 1
+2026/12/15 21:33:49 9890aab283f7e96d25512935 fault {"at_ms":10001,"action":"kill_leader","node":0,"amount":0}
+2026/12/15 21:33:49 9890aab283f7e96d25512935 election leader 1 term 2
+2026/12/15 21:33:56 9890aab283f7e96d25512935 fault {"at_ms":17000,"action":"heal","node":0,"amount":0}
+2026/12/15 21:33:59 9890aab283f7e96d25512935 fault {"at_ms":20000,"action":"partition","node":2,"amount":0}
+2026/12/15 21:34:19 9890aab283f7e96d25512935 fault {"at_ms":40000,"action":"heal","node":0,"amount":0}
+2026/12/15 21:34:19 9890aab283f7e96d25512935 election leader 1 term 39
+2026/12/15 21:34:24 9890aab283f7e96d25512935 finish PASS
+raftkv demo PASS 2542 operations, 0 witness calls

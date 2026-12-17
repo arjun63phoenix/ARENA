@@ -1,0 +1,6 @@
+duration_ms: 6000
+faults:
+  - {at_ms: 1200, action: kill_leader}
+  - {at_ms: 2800, action: heal}
+  - {at_ms: 3500, action: partition, node: 2}
+  - {at_ms: 4900, action: heal}

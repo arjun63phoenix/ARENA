@@ -1,0 +1,42 @@
+{
+  "p50_ms": 10.25,
+  "p95_ms": 52.46,
+  "p99_ms": 146.44,
+  "completed": 313,
+  "elections_ms": [
+    524
+  ],
+  "windows": [
+    {
+      "start_ms": 0,
+      "end_ms": 1201,
+      "faults": "baseline",
+      "ops_s": 54.95
+    },
+    {
+      "start_ms": 1201,
+      "end_ms": 2800,
+      "faults": "kill_leader",
+      "ops_s": 41.9
+    },
+    {
+      "start_ms": 2800,
+      "end_ms": 3500,
+      "faults": "baseline",
+      "ops_s": 55.71
+    },
+    {
+      "start_ms": 3500,
+      "end_ms": 4900,
+      "faults": "partition",
+      "ops_s": 55.0
+    },
+    {
+      "start_ms": 4900,
+      "end_ms": 6025,
+      "faults": "baseline",
+      "ops_s": 56.89
+    }
+  ],
+  "anomalies": 8
+}

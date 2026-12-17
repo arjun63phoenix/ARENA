@@ -1,0 +1,9 @@
+duration_ms: 8500
+faults:
+  - {at_ms: 1000, action: delay, node: 0, amount: 110}
+  - {at_ms: 1400, action: delay, node: 1, amount: 130}
+  - {at_ms: 2600, action: pause, node: 0}
+  - {at_ms: 3000, action: pause, node: 1}
+  - {at_ms: 4900, action: heal}
+  - {at_ms: 6300, action: drop, node: 2, amount: 60}
+  - {at_ms: 7600, action: heal}

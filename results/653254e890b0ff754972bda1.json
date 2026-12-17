@@ -1,0 +1,58 @@
+{
+  "p50_ms": 12.53,
+  "p95_ms": 54.44,
+  "p99_ms": 230.32,
+  "completed": 295,
+  "elections_ms": [],
+  "windows": [
+    {
+      "start_ms": 0,
+      "end_ms": 1000,
+      "faults": "baseline",
+      "ops_s": 58.0
+    },
+    {
+      "start_ms": 1000,
+      "end_ms": 1400,
+      "faults": "delay",
+      "ops_s": 50.0
+    },
+    {
+      "start_ms": 1400,
+      "end_ms": 2600,
+      "faults": "delay+delay",
+      "ops_s": 57.5
+    },
+    {
+      "start_ms": 2600,
+      "end_ms": 3001,
+      "faults": "delay+delay+pause",
+      "ops_s": 0.0
+    },
+    {
+      "start_ms": 3001,
+      "end_ms": 4900,
+      "faults": "delay+delay+pause+pause",
+      "ops_s": 0.0
+    },
+    {
+      "start_ms": 4900,
+      "end_ms": 6300,
+      "faults": "baseline",
+      "ops_s": 27.86
+    },
+    {
+      "start_ms": 6300,
+      "end_ms": 7600,
+      "faults": "drop",
+      "ops_s": 50.0
+    },
+    {
+      "start_ms": 7600,
+      "end_ms": 8557,
+      "faults": "baseline",
+      "ops_s": 45.98
+    }
+  ],
+  "anomalies": 22
+}

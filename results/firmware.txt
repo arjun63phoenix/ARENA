@@ -1,0 +1,7 @@
+Processing esp32dev (platform: espressif32@6.10.0; board: esp32dev; framework: arduino)
+PLATFORM: Espressif 32 (6.10.0) > Espressif ESP32 Dev Module
+Successfully created esp32 image.
+RAM:   [=         ]  14.4% (used 47288 bytes from 327680 bytes)
+Flash: [=======   ]  73.1% (used 958077 bytes from 1310720 bytes)
+Successfully created esp32 image.
+========================= [SUCCESS] Took 25.45 seconds =========================

@@ -1,0 +1,21 @@
+[Unit]
+Description=ARENA single Raft member
+After=network.target
+
+[Service]
+DynamicUser=yes
+StateDirectory=arena
+EnvironmentFile=/etc/arena.env
+ExecStart=/usr/local/bin/raftkv -dir /var/lib/arena
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

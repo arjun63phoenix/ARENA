@@ -1,0 +1,4 @@
+SELECT COUNT(*) FROM experiments 2
+SELECT COUNT(*) FROM operations 608
+SELECT COUNT(*) FROM faults 11
+SELECT COUNT(*) FROM node_metrics 426

@@ -1,0 +1,4 @@
+failover PASS 213 operations max risk 0.2584353557709203
+['', 'Recovery requested for node 1']
+quorum PASS 287 operations max risk 0.20830935240171794
+['Load reduced: majority unavailable or high risk', 'Recovery requested for node 1', 'Stable majority: normal load restored']

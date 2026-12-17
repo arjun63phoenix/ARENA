@@ -1,0 +1,4 @@
+Controller /run 2c362a1359982ae247494612
+Watcher persisted 263 operations in MySQL and generated report 2c362a1359982ae247494612 PASS
+Election ms: [676]
+2c362a1359982ae247494612 failover {'p50_ms': 9.71, 'p95_ms': 55.38, 'p99_ms': 783.92, 'completed': 263, 'elections_ms': [676], 'windows': [{'start_ms': 0, 'end_ms': 1202, 'faults': 'baseline', 'ops_s': 53.24}, {'start_ms': 1202, 'end_ms': 2800, 'faults': 'kill_leader', 'ops_s': 36.92}, {'start_ms': 2800, 'end_ms': 3500, 'faults': 'baseline', 'ops_s': 64.29}, {'start_ms': 3500, 'end_ms': 4900, 'faults': 'partition', 'ops_s': 22.14}, {'start_ms': 4900, 'end_ms': 6043, 'faults': 'baseline', 'ops_s': 55.99}], 'anomalies': 9}

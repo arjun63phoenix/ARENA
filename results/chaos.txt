@@ -1,0 +1,32 @@
+2026/12/15 21:24:30 398c8273af1414256a041888 start failover
+2026/12/15 21:24:30 398c8273af1414256a041888 election leader 0 term 1
+2026/12/15 21:24:31 398c8273af1414256a041888 fault {"at_ms":1209,"action":"kill_leader","node":0,"amount":0}
+2026/12/15 21:24:32 398c8273af1414256a041888 election leader 1 term 2
+2026/12/15 21:24:33 398c8273af1414256a041888 fault {"at_ms":2800,"action":"heal","node":0,"amount":0}
+2026/12/15 21:24:33 398c8273af1414256a041888 fault {"at_ms":3500,"action":"partition","node":2,"amount":0}
+2026/12/15 21:24:35 398c8273af1414256a041888 fault {"at_ms":4900,"action":"heal","node":0,"amount":0}
+2026/12/15 21:24:35 398c8273af1414256a041888 election leader 1 term 5
+2026/12/15 21:24:36 398c8273af1414256a041888 finish FAIL
+buggy failover FAIL 311 operations, 3 witness calls
+2026/12/15 21:24:37 4490b8d6866faf0be9b0ed66 start failover
+2026/12/15 21:24:37 4490b8d6866faf0be9b0ed66 election leader 1 term 1
+2026/12/15 21:24:38 4490b8d6866faf0be9b0ed66 fault {"at_ms":1201,"action":"kill_leader","node":1,"amount":0}
+2026/12/15 21:24:39 4490b8d6866faf0be9b0ed66 election leader 0 term 2
+2026/12/15 21:24:40 4490b8d6866faf0be9b0ed66 fault {"at_ms":2800,"action":"heal","node":0,"amount":0}
+2026/12/15 21:24:41 4490b8d6866faf0be9b0ed66 fault {"at_ms":3500,"action":"partition","node":2,"amount":0}
+2026/12/15 21:24:42 4490b8d6866faf0be9b0ed66 fault {"at_ms":4900,"action":"heal","node":0,"amount":0}
+2026/12/15 21:24:42 4490b8d6866faf0be9b0ed66 election leader 0 term 5
+2026/12/15 21:24:43 4490b8d6866faf0be9b0ed66 finish PASS
+raftkv failover PASS 313 operations, 0 witness calls
+2026/12/15 21:24:44 653254e890b0ff754972bda1 start quorum
+2026/12/15 21:24:44 653254e890b0ff754972bda1 election leader 0 term 1
+2026/12/15 21:24:45 653254e890b0ff754972bda1 fault {"at_ms":1000,"action":"delay","node":0,"amount":110}
+2026/12/15 21:24:45 653254e890b0ff754972bda1 fault {"at_ms":1400,"action":"delay","node":1,"amount":130}
+2026/12/15 21:24:47 653254e890b0ff754972bda1 fault {"at_ms":2600,"action":"pause","node":0,"amount":0}
+2026/12/15 21:24:47 653254e890b0ff754972bda1 fault {"at_ms":3001,"action":"pause","node":1,"amount":0}
+2026/12/15 21:24:49 653254e890b0ff754972bda1 fault {"at_ms":4900,"action":"heal","node":0,"amount":0}
+2026/12/15 21:24:49 653254e890b0ff754972bda1 election leader 0 term 7
+2026/12/15 21:24:50 653254e890b0ff754972bda1 fault {"at_ms":6300,"action":"drop","node":2,"amount":60}
+2026/12/15 21:24:52 653254e890b0ff754972bda1 fault {"at_ms":7600,"action":"heal","node":0,"amount":0}
+2026/12/15 21:24:52 653254e890b0ff754972bda1 finish PASS
+raftkv quorum PASS 295 operations, 0 witness calls

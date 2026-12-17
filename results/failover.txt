@@ -1,0 +1,8 @@
+test_committed_and_deduplicated (__main__.Failover.test_committed_and_deduplicated) ... Killed leader 2, elected 0
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 8.068s
+
+OK
+70/70 writes recovered, snapshot catch-up and cold retry OK
