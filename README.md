@@ -1,6 +1,6 @@
 # ARENA
 
-[![CI](../../actions/workflows/chaos.yml/badge.svg)](../../actions/workflows/chaos.yml)
+[![CI](https://github.com/arjun63phoenix/ARENA/actions/workflows/chaos.yml/badge.svg)](https://github.com/arjun63phoenix/ARENA/actions/workflows/chaos.yml)
 
 A small Linux Raft key-value store and a reproducible chaos lab. Three
 independent Go processes use real files and HTTP. The controller kills
