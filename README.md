@@ -17,7 +17,7 @@ into a MySQL dataset, charts, live alerts and recovery actions.
 | Part | State |
 |---|---|
 | Local three-node lab on Linux | Tested before the latest code changes |
-| GitHub Actions | **Unverified**: no hosted run yet |
+| GitHub Actions | Passing |
 | Telegram bot | **Unverified**: no real messages sent |
 | VM deployment | **Unverified**: never run on a VM |
 | ESP32 hardware | **Unverified**: an earlier firmware compiled; never flashed |
